@@ -16,6 +16,19 @@
 &lt;p&gt;Want to help? Testing on real hardware is the most useful thing right now: see &lt;a href=&quot;https://github.com/KittyLinux/kittylinux/blob/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>KittyLinux has its own package repository</title>
+      <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-16-package-repository</link>
+      <guid isPermaLink="true">https://kittylinux.github.io/kittylinux/news.html#2026-12-16-package-repository</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <category>manual-action</category>
+      <category>update</category>
+      <description>&lt;p&gt;KittyLinux&#x27;s own packages (branding, settings, tools, &lt;code&gt;khwd&lt;/code&gt;) now update online, like everything else, from the signed &lt;code&gt;[kittylinux]&lt;/code&gt; repository.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;If you installed from the 2026.12.15 or 2026.12.16 ISO&lt;/strong&gt;, your system doesn&#x27;t know about it yet. Add it once, with the four steps in &lt;a href=&quot;https://kittylinux.github.io/kittylinux/docs-repository.html#add-it-to-an-older-install&quot;&gt;Using the KittyLinux repository&lt;/a&gt;. It takes two minutes. After that, &lt;code&gt;kitty-update&lt;/code&gt; keeps KittyLinux&#x27;s packages up to date.&lt;/p&gt;
+&lt;p&gt;Every package is signed with the &lt;strong&gt;KittyLinux Release Key&lt;/strong&gt;. Check that its fingerprint is exactly:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;672F 51FE 57F9 F8B9 7B3B  19BA 3AEC 8F16 CA95 52C5&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Installs from newer ISOs are set up automatically.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>KittyLinux 2026.12.15: the first ISO</title>
       <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-15-first-iso</link>
       <guid isPermaLink="true">https://kittylinux.github.io/kittylinux/news.html#2026-12-15-first-iso</guid>
