@@ -5,7 +5,30 @@
     <link>https://kittylinux.github.io/kittylinux/news.html</link>
     <description>Releases and important changes in KittyLinux. Items tagged manual-action need you to do something before or after updating.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>KittyLinux b001, the first beta</title>
+      <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-29-b001-beta</link>
+      <guid isPermaLink="true">https://kittylinux.github.io/kittylinux/news.html#2026-12-29-b001-beta</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <category>release</category>
+      <description>&lt;p&gt;The first beta is here! The USB stick now starts a desktop with a graphical installer, and a Wi-Fi window opens by itself, so you can install KittyLinux without a terminal. Newer laptops get their sound firmware, and there&#x27;s a guide for &lt;a href=&quot;https://kittylinux.github.io/kittylinux/docs-restore.html&quot;&gt;undoing a bad update&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Already have KittyLinux?&lt;/strong&gt; You don&#x27;t need the new ISO. Run &lt;code&gt;kitty-update&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Help test it:&lt;/strong&gt; it needs more tests on real computers. Start it from a USB stick, look around, and &lt;a href=&quot;https://kittylinux.github.io/kittylinux/docs-testing.html&quot;&gt;tell us how it went&lt;/a&gt;, even if it failed.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://kittylinux.github.io/kittylinux/download.html&quot;&gt;Download b001&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Update any older KittyLinux to the newest version</title>
+      <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-29-repair-old-installs</link>
+      <guid isPermaLink="true">https://kittylinux.github.io/kittylinux/news.html#2026-12-29-repair-old-installs</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <category>update</category>
+      <description>&lt;p&gt;&lt;code&gt;kitty-update&lt;/code&gt; now brings an installed KittyLinux fully up to date: newer signing keys first, then every package, then what newer installs come with. Xfce gets its volume button and battery indicator at the next login, and the volume keys work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Does your update fail, or is your install from an old ISO?&lt;/strong&gt; The new repair script checks which release you have, repairs the signing keys, the repository, the clock and the mirrors, and then updates everything:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;curl -fLO https://kittylinux.github.io/kittylinux/kitty-repair.sh
+sudo bash kitty-repair.sh&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;It works on every release since the first one, 2026.12.15. It takes a snapshot first, and doesn&#x27;t touch your own files. &lt;a href=&quot;https://kittylinux.github.io/kittylinux/docs-tools.html#kitty-repair&quot;&gt;What it does&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>New home: the KittyLinux organization and website</title>
       <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-16-new-home</link>
