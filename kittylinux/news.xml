@@ -5,7 +5,19 @@
     <link>https://kittylinux.github.io/kittylinux/news.html</link>
     <description>Releases and important changes in KittyLinux. Items tagged manual-action need you to do something before or after updating.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>KittyLinux b002, an ISO for every computer</title>
+      <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-31-b002-beta</link>
+      <guid isPermaLink="true">https://kittylinux.github.io/kittylinux/news.html#2026-12-31-b002-beta</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <category>release</category>
+      <description>&lt;p&gt;The second beta is here. Pick the ISO that fits your computer: a live &lt;strong&gt;Plasma&lt;/strong&gt; or &lt;strong&gt;Xfce&lt;/strong&gt; desktop, &lt;strong&gt;text&lt;/strong&gt; only, or one made for &lt;strong&gt;NVIDIA&lt;/strong&gt;, &lt;strong&gt;AMD&lt;/strong&gt;, the &lt;strong&gt;Steam Deck&lt;/strong&gt;, a &lt;strong&gt;cinema&lt;/strong&gt; PC or a &lt;strong&gt;server&lt;/strong&gt;. Every one can install any desktop. &lt;a href=&quot;https://kittylinux.github.io/kittylinux/choose.html&quot;&gt;Six questions&lt;/a&gt; find yours.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;kpm&lt;/strong&gt;, the Kitty Package Manager, is new too. It searches our packages, community apps, the AUR and Flathub at once, and there&#x27;s an &lt;a href=&quot;https://kittylinux.github.io/kittylinux/apps.html&quot;&gt;app store&lt;/a&gt; to go with it.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Already have KittyLinux?&lt;/strong&gt; You don&#x27;t need an ISO. Run &lt;code&gt;kitty-update&lt;/code&gt; twice, then restart.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Help test it:&lt;/strong&gt; Gaming Mode on a real Steam Deck and the NVIDIA ISO on a real card haven&#x27;t been tested yet. &lt;a href=&quot;https://kittylinux.github.io/kittylinux/docs-testing.html&quot;&gt;Tell us how it went&lt;/a&gt;, even if it failed.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://kittylinux.github.io/kittylinux/download.html&quot;&gt;Download b002&lt;/a&gt;. The files are on the Internet Archive, with torrents.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>KittyLinux b001, the first beta</title>
       <link>https://kittylinux.github.io/kittylinux/news.html#2026-12-29-b001-beta</link>
